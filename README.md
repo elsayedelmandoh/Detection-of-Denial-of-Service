@@ -25,6 +25,6 @@ Contributions are welcome! If you have suggestions, improvements, or additional 
 
 ## Author
 
-This repository is maintained by Elsayed Elmandoh, an AI Engineer. You can connect with Elsayed on [LinkedIn](https://www.linkedin.com/in/elsayed-elmandoh-77544428a/) or follow him on [Twitter\X](https://x.com/aang0007) for updates and discussions related to Machine Learning.
+developed by
 
-Happy coding and Machine Learning!
+* elsayed elmandoh - nlp/llm engineer - [elsayedelmandoh.github.io](https://elsayedelmandoh.github.io/)
